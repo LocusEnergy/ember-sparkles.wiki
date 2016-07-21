@@ -1,6 +1,4 @@
-# Minutes
-
-## July 31st, 2016
+# July 31st, 2016
 
 PR by Zach and Albert:
     - https://github.com/LocusEnergy/ember-sparkles/pull/3
